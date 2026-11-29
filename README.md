@@ -2,6 +2,12 @@
 🎓 AI & Data Science Enthusiast | 🤖 Machine Learning | 🐍 Python Developer | Building AI-powered solutions<br><br>Hey, I’m Virat Dhama 👋<br><br>Building intelligent solutions with AI, Machine Learning & Code.<br><br>I’m a technology enthusiast passionate about Artificial Intelligence, Machine Learning, Data Science, and software development. I enjoy turning ideas into practical applications, exploring emerging technologies, and building projects that solve real-world problems.<br><br>* 🔭 Currently working on: AI-powered applications and innovative software projects<br>* 🌱 Currently learning: Machine Learning, Data Science, Python, and AI development<br>* 🧠 Research interests: Prompt Engineering, AI applications, and intelligent systems<br>* 🛠️ Tech stack: Python, NumPy, Pandas, Scikit-learn, Streamlit, FastAPI, React, and Git<br>* 🚀 Goal: Build impactful AI products and contribute to meaningful open-source projects<br>* 📄 Research: Published work on Prompt Engineering in the Era of Artificial Intelligence<br>* 🤝 Open to: Collaborations, research opportunities, hackathons, and exciting tech projects<br><br>💡 My Philosophy<br><br>Learn continuously. Build boldly. Turn ideas into impact.<br><br>
 
 
+## Selected projects
+
+- [Medora](https://github.com/ViratDhama01/Hospital_system) covers patient registration, scheduling, and staff workflows.
+- [FarmDirect](https://github.com/ViratDhama01/Farm-Direct) explores direct trade between farmers and buyers.
+- [Sentiment Studio](https://github.com/ViratDhama01/Sentiment-Studio) is a Streamlit sentiment-analysis project.
+
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/virat.dhama.2025) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/viraatdhama) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/viratdhama) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:virat.dhama01@gmail.com) 
 
