@@ -2,6 +2,8 @@
 🎓 AI & Data Science Enthusiast | 🤖 Machine Learning | 🐍 Python Developer | Building AI-powered solutions<br><br>Hey, I’m Virat Dhama 👋<br><br>Building intelligent solutions with AI, Machine Learning & Code.<br><br>I’m a technology enthusiast passionate about Artificial Intelligence, Machine Learning, Data Science, and software development. I enjoy turning ideas into practical applications, exploring emerging technologies, and building projects that solve real-world problems.<br><br>* 🔭 Currently working on: AI-powered applications and innovative software projects<br>* 🌱 Currently learning: Machine Learning, Data Science, Python, and AI development<br>* 🧠 Research interests: Prompt Engineering, AI applications, and intelligent systems<br>* 🛠️ Tech stack: Python, NumPy, Pandas, Scikit-learn, Streamlit, FastAPI, React, and Git<br>* 🚀 Goal: Build impactful AI products and contribute to meaningful open-source projects<br>* 📄 Research: Published work on Prompt Engineering in the Era of Artificial Intelligence<br>* 🤝 Open to: Collaborations, research opportunities, hackathons, and exciting tech projects<br><br>💡 My Philosophy<br><br>Learn continuously. Build boldly. Turn ideas into impact.<br><br>
 
 
+[View my professional portfolio](https://viratdhama01.github.io/professional-portfolio/)
+
 ## Selected projects
 
 - [Medora](https://github.com/ViratDhama01/Hospital_system) covers patient registration, scheduling, and staff workflows.
