@@ -1,6 +1,8 @@
 <div align="center">
-  <img src="assets/header.gif" width="100%" alt="VIRAT — AI and ML developer" />
+  <img src="./assets/header.svg" width="100%" alt="VIRAT — AI and ML developer" />
 </div>
+
+<p align="center"><a href="https://viratdhama01.github.io/ViratDhama01/">Open full animated profile</a></p>
 
 ### 🟥 about `git log --graph`
 
@@ -32,15 +34,14 @@
 
 ### 🟥 stats `git shortlog -s`
 
-<!-- Replace YOUR_GITHUB_USERNAME with your actual GitHub username. -->
 <p align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&bg_color=08080c&title_color=ff3045&icon_color=ff3045&text_color=e8e8e8&border_color=321019" alt="GitHub stats" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&bg_color=08080c&title_color=ff3045&text_color=e8e8e8&border_color=321019" alt="Top languages" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=ViratDhama01&show_icons=true&bg_color=08080c&title_color=ff3045&icon_color=ff3045&text_color=e8e8e8&border_color=321019" alt="GitHub stats" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ViratDhama01&layout=compact&bg_color=08080c&title_color=ff3045&text_color=e8e8e8&border_color=321019" alt="Top languages" />
 </p>
 
 ### 🟥 activity `git log --oneline`
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=08080c&color=ff3045&line=ff3045&point=ffffff&area=true&hide_border=true" alt="Contribution activity" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ViratDhama01&bg_color=08080c&color=ff3045&line=ff3045&point=ffffff&area=true&hide_border=true" alt="Contribution activity" />
 
 ### 🟥 projects `ls ./projects`
 

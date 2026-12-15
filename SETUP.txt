@@ -1,14 +1,1 @@
-1. Create a public GitHub repository with the exact same name as your GitHub username and initialize it with a README.
-2. Replace its README.md with the included README.md and upload the assets folder at the repository root.
-3. Replace every YOUR_GITHUB_USERNAME in README.md with your actual GitHub username.
-4. Commit the files. View your profile with GitHub dark theme enabled.
-5. Optional: use your own photo as the GitHub profile avatar via Settings.
-The animated banner is local. Stats and activity cards rely on external public services, may be rate limited, and show actual account data rather than invented stats. GitHub controls its native sidebar, fonts, layout and contribution heatmap; the README cannot override them.
-
-FULL ANIMATED WEBSITE (GitHub Pages)
-1. Set your exact GitHub username in config.js, and replace YOUR_GITHUB_USERNAME in README.md.
-2. Upload all files and the assets folder to the root of your public profile repository (named exactly like your username).
-3. In repository Settings > Pages, select Deploy from a branch, main, / (root), Save.
-4. Open https://YOUR_USERNAME.github.io/YOUR_USERNAME/ (or the URL shown by Pages).
-5. For local preview, open index.html. Live statistics require internet access and GitHub API availability.
-Native GitHub README cannot run custom CSS or JavaScript; full animations are on Pages. The reference is recreated visually, not copied pixel-for-pixel. No fabricated contribution numbers.
+Profile configured for ViratDhama01. Enable GitHub Pages from main / (root) in Settings > Pages if not already enabled. Native README uses animated SVG; custom page uses CSS and JS. Public API events are not full contribution history.
