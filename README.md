@@ -41,7 +41,9 @@
 
 ### 🟥 activity `git log --oneline`
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ViratDhama01&bg_color=08080c&color=ff3045&line=ff3045&point=ffffff&area=true&hide_border=true" alt="Contribution activity" />
+[![Recent profile repository commits](./assets/activity.svg)](https://github.com/ViratDhama01/ViratDhama01/commits/main/)
+
+[View full contribution activity on GitHub](https://github.com/ViratDhama01#year-link-2026)
 
 ### 🟥 projects `ls ./projects`
 
