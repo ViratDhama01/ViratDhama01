@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="VIRAT — AI and ML developer" />
+  <img src="./assets/gif1.gif" width="100%" alt="VIRAT — AI and ML developer" />
 </div>
 
 <p align="center"><a href="https://viratdhama01.github.io/ViratDhama01/">Open full animated profile</a></p>
